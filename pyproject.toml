@@ -1,0 +1,23 @@
+[project]
+name = "ocr_json_pipeline"
+version = "0.1.0"
+description = "Minimal OCR to JSON pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.authors]
+name = "Khushi"
+
+[project.dependencies]
+pillow = "*"
+easyocr = "*"
+opencv-python = "*"
+numpy = "*"
+click = "*"
+
+[project.optional-dependencies]
+test = ["pytest", "pytest-mock"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
